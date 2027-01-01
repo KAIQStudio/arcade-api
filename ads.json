@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "enabled": false,
+  "failure_interval": 5,
+  "disabled_games": []
+}
